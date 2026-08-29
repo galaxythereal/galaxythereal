@@ -21,7 +21,7 @@
 
 - **Edge inference** — pruning, quantisation and TensorRT/ONNX deployment on Jetson-class hardware.
 - **Computer vision & signal models** — object tracking, EEG/BCI classification, sensor fusion.
-- **AI on silicon** — CNN accelerators and systolic arrays in Verilog, where the model *is* the datapath.
+- **AI on silicon** — CNN accelerators and systolic arrays in Verilog, taped out to SKY130 — where the model *is* the datapath.
 
 ### Selected work
 
@@ -29,6 +29,7 @@
 | --- | --- |
 | **[UETrack — MTC-AIC4](https://github.com/galaxythereal/MTC-AIC4_STAGE_II)** &nbsp;<img src="https://img.shields.io/github/actions/workflow/status/galaxythereal/MTC-AIC4_STAGE_II/ci.yml?style=flat-square&label=CI" alt="CI"> | Efficient aerial single-object tracking. Pruned UETrack (FastiTPN-Tiny encoder, anchor-free CENTER head) to a vision-only core and shipped it as a TensorRT FP16 engine on a Jetson Orin Nano (4 GB), with automatic TensorRT → ONNX Runtime → PyTorch backend fallback. **~93 FPS sustained over 74,293 frames**, ≈5 ms/frame compute. |
 | **[EEG Classification — MTC-AIC3](https://github.com/galaxythereal/FEEG)** | Brain–computer interface competition entry: two independent pipelines for SSVEP and Motor Imagery tasks, trained separately and merged into a single submission. |
+| **VBT Accelerator — SKY130 ASIC** &nbsp;<img src="https://img.shields.io/badge/private-Apache%202.0-6e7681?style=flat-square" alt="private"> | A barbell-mounted, single-IMU edge-AI chip that turns raw motion into a lift verdict. Full on-chip pipeline: SPI front-end -> Gram-Schmidt orientation -> biquad filtering -> velocity integration -> per-rep features -> an **INT8 MLP (70&rarr;128&rarr;64&rarr;3)** classifier. One rate-agnostic RTL tree hardens as a **Caravel user macro on SKY130** *and* runs unchanged on FPGA through a fully open flow. **21/21 Icarus regression, bit-exact against a C golden model.** |
 | **VBT Data Collection Platform** &nbsp;<img src="https://img.shields.io/badge/private-research%20in%20review-6e7681?style=flat-square" alt="private"> | Research-grade C++ capture platform for velocity-based training — IMU + camera fusion, BIDS-style dataset layout, per-file SHA-256 manifests, build provenance and crash-recoverable sessions. Paper under review (NILES 2026). |
 | **[LeNet-5 CNN on FPGA](https://github.com/galaxythereal/IEEE_CASS_Digital_Design_Competition)** | MNIST classifier as pure hardware on an Arty A7 — systolic PE array, conv/maxpool/FC layers and a master FSM in Verilog. IEEE CASS 2025. |
 | **[Optical Mark Recognition](https://github.com/galaxythereal/OMR-System)** | Bubble-sheet grading from photographs: classical image processing feeding an ML classifier for answer detection. |

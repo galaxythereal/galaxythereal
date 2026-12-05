@@ -47,6 +47,10 @@ Computer Engineering at Menoufia University. Working on inertial motion capture 
 
 <sub>Full-stack web and React Native work (clinic software, LMS platforms, mobile apps) is secondary and mostly lives in private repositories.</sub>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=galaxythereal&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
+</p>
+
 <p align="left">
   <a href="https://galaxythereal.github.io">Website</a> ·
   <a href="https://linkedin.com/in/eng-mahmoud-ezzat">LinkedIn</a>
